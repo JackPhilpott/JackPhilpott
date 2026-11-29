@@ -37,6 +37,11 @@ needs assessments in northern Nigeria.
   open satellite data with the Earth Engine Python API, validated against JRC and OCHA, with an
   [interactive dashboard](https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html).
   An open-data rebuild of the REACH monitoring system I ran in South Sudan.
+- [valencia-2024-flood-mapping](https://github.com/JackPhilpott/valencia-2024-flood-mapping):
+  Sentinel-1 flood mapping of the October 2024 Valencia floods with the Earth Engine Python API:
+  the flood extent at image time, validated against Copernicus EMS, a recession series and tests of
+  open building-extraction models, with tests, Docker and CI, and a
+  [web map](https://jackphilpott.github.io/valencia-2024-flood-mapping/).
 
 **Elsewhere**
 [Website](https://jackphilpott.github.io) · [LinkedIn](https://www.linkedin.com/in/jackphilpottgis/)
