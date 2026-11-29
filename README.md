@@ -30,11 +30,13 @@ needs assessments in northern Nigeria.
   (code as of 2020, no assessment data).
 - [methane-s5p-explorer](https://github.com/JackPhilpott/methane-s5p-explorer): Sentinel-5P
   methane over western Turkmenistan with the Earth Engine Python API: a 2023–2025 anomaly map and
-  monthly series, with tests, Docker and CI.
+  monthly series, with tests, Docker and CI, and an
+  [interactive map](https://jackphilpott.github.io/methane-s5p-explorer/map.html).
 - [south-sudan-flood-drought-monitor](https://github.com/JackPhilpott/south-sudan-flood-drought-monitor):
   monthly flood, rainfall and vegetation indicators for South Sudan's 79 counties, 2019–2025, from
-  open satellite data with the Earth Engine Python API, validated against JRC and OCHA. An open-data
-  rebuild of the REACH monitoring system I ran in South Sudan.
+  open satellite data with the Earth Engine Python API, validated against JRC and OCHA, with an
+  [interactive dashboard](https://jackphilpott.github.io/south-sudan-flood-drought-monitor/dashboard.html).
+  An open-data rebuild of the REACH monitoring system I ran in South Sudan.
 
 **Elsewhere**
 [Website](https://jackphilpott.github.io) · [LinkedIn](https://www.linkedin.com/in/jackphilpottgis/)
